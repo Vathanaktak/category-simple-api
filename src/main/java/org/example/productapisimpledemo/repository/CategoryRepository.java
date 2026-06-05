@@ -10,9 +10,9 @@ import java.util.NoSuchElementException;
 @Repository
 public class CategoryRepository {
     private final List<Category> categories = new ArrayList<>(){{
-        add(new Category(1,"Coca","Drink",true));
-        add(new Category(2,"ize","a lot of sugar",false));
-        add(new Category(3,"sting","cut leg",true));
+        add(new Category(1, "Electronics", "Smartphones, laptops, accessories, and other consumer electronic devices.",true));
+        add(new Category(2,"Clothing & Apparel","Men, women, and children fashion wear, shoes, and seasonal clothing line items.",false));
+        add(new Category(3,"Home & Kitchen", "Furniture, cooking appliances, decorative accents, and organizational storage options.",true));
     }};
     public List<Category> getAllCategory(){
         return categories;
