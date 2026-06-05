@@ -46,7 +46,7 @@ public class CategoryServiceImpl implements CategoryService{
         var category = mapToCategory(categoryRequest);
         category.setId(nextId++);
         return mapToCategoryResponse(
-                categoryRepository.createProduct(category));
+                categoryRepository.createCategory(category));
     }
 
     @Override
@@ -65,7 +65,7 @@ public class CategoryServiceImpl implements CategoryService{
         if(updateCategoryRequest.name() != null){
             existingCategory.setName(updateCategoryRequest.name());
         }
-        categoryRepository.updateProduct(existingCategory);
+        categoryRepository.updateCategory(existingCategory);
         return mapToCategoryResponse(existingCategory);
     }
 

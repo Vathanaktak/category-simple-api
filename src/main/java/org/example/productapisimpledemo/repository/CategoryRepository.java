@@ -42,7 +42,7 @@ public class CategoryRepository {
 //        product1.setPrice(product.getPrice());
 //
 //    }
-    public Category updateProduct(Category updateCategory){
+    public Category updateCategory(Category updateCategory){
         for(int i=0;i<categories.size();i++){
             var category = categories.get(i);
             if(category.getId().equals(updateCategory.getId()) ){
@@ -53,7 +53,7 @@ public class CategoryRepository {
         return null;
     }
     //create
-    public Category createProduct(Category category){
+    public Category createCategory(Category category){
         categories.add(category);
         return category;
     }
